@@ -38,6 +38,8 @@ Claude (Anthropic) literatür taramasına destek, künye doğrulama ve iddialar�
 
 Türkçe ve İngilizce son taslaklar hazır (Kasım 2026); kayıtlara göre yayıncı onayı, ortak yazarlık ve izin işleri açık. Yayımlanmış bir kitap değildir.
 
+Bu sayfadaki sayılar (kaynak, iddia ve denetim sonuçları) Kasım 2026 tarihli çalışma kayıtlarından alındı; kayıtlar bu depoda bulunmuyor.
+
 ## Yayınlanabilir dosyalar
 
 | Dosya | Karar |
